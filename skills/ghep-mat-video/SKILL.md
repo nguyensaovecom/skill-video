@@ -47,4 +47,4 @@ Bước thay người bị khóa tới khi dự án có biên bản đồng ý h
 
 ## Kho kiến thức
 
-Đọc `kien-thuc/03-ghep-mat-va-doi-vat-the.md` trong repo `nguyensaovecom/skill-video`; không được thì tìm Google Doc "Video AI 03 · Thay người và đổi vật thể trong video" trong thư mục Video AI trên Drive. Cập nhật cùng lúc vào skill, repo GitHub và Google Doc.
+Đọc `kien-thuc/03-ghep-mat-va-doi-vat-the.md` trong repo `nguyensaovecom/skill-video`; không được thì tìm Google Doc "Video AI 03 · Thay người và đổi vật thể trong video" trong thư mục Video AI trên Drive. Cập nhật kiến thức: theo `sao-home/docs/cap-nhat-skill.md` (sửa trong repo GitHub, không cập nhật thẻ skill trên claude.ai hay Google Doc).

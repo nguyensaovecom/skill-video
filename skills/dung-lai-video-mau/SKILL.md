@@ -40,4 +40,4 @@ Lời dài hơn sức chứa thì tách hoặc thiết kế lại cảnh, không
 
 ## Kho kiến thức
 
-Đọc `kien-thuc/02-dung-lai-video-mau.md` trong repo `nguyensaovecom/skill-video`; không được thì tìm Google Doc "Video AI 02 · Dựng lại video mẫu" trong thư mục Video AI trên Drive. Cập nhật cùng lúc vào skill, repo GitHub và Google Doc.
+Đọc `kien-thuc/02-dung-lai-video-mau.md` trong repo `nguyensaovecom/skill-video`; không được thì tìm Google Doc "Video AI 02 · Dựng lại video mẫu" trong thư mục Video AI trên Drive. Cập nhật kiến thức: theo `sao-home/docs/cap-nhat-skill.md` (sửa trong repo GitHub, không cập nhật thẻ skill trên claude.ai hay Google Doc).

@@ -39,4 +39,4 @@ Mỗi bước ra một tệp JSON và một báo cáo HTML mở không cần m�
 
 ## Kho kiến thức
 
-Đọc `kien-thuc/01-phim-ngan-tu-truyen.md` trong repo `nguyensaovecom/skill-video`; không được thì tìm Google Doc "Video AI 01 · Phim ngắn AI từ truyện" trong thư mục Video AI trên Drive. Cập nhật cùng lúc vào skill, repo GitHub và Google Doc.
+Đọc `kien-thuc/01-phim-ngan-tu-truyen.md` trong repo `nguyensaovecom/skill-video`; không được thì tìm Google Doc "Video AI 01 · Phim ngắn AI từ truyện" trong thư mục Video AI trên Drive. Cập nhật kiến thức: theo `sao-home/docs/cap-nhat-skill.md` (sửa trong repo GitHub, không cập nhật thẻ skill trên claude.ai hay Google Doc).
